@@ -1,0 +1,4 @@
+# VirtualBox diagnostic logs
+VirtualBoxVM-*.log
+VBoxHeadless-*.log
+*.log
